@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zemanium is a Berlin‑based geothermal invention laboratory founded in 2026 by Toni Zemani. The company develops hardware and open‑source models for super‑hot geothermal wells, including the Durandal casing joint designed to operate at temperatures up to 500 °C. Zemanium publishes a range of open data sets such as monthly temperature and production records for Fervo Energy’s Project Red wells, Nevada geothermal plant output, field temperature histories, and simulated levelized cost of electricity cases generated with a GEOPHIRES‑based model. All data and software are released under CC BY 4.0 licenses, enabling researchers, engineers, and investors to explore enhanced geothermal systems without proprietary barriers.
+Zemanium is a Berlin‑based geothermal invention laboratory founded in 2026 by Toni Zemani. The company develops technology for deep, super‑hot rock geothermal wells operating above 375 °C, including the Durandal casing joint designed to survive temperatures of 450‑500 °C. Zemanium openly publishes a range of data and models: monthly forecasts for Fervo Energy’s Project Red well pair, Nevada geothermal plant output records, field temperature series, and a GEOPHIRES‑based power‑cost simulation model. All datasets are provided as read‑only, no‑key JSON via a public MCP server and are licensed under CC BY 4.0, supporting open research and agent‑based analysis.
 
 **Areas:** Company · Geothermal · Energy · Forecasting · Open Data · MCP
 
@@ -96,23 +96,23 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://zemanium.com)
-- [Support](https://zemanium.com/#contact)
+- [Documentation](https://zemanium.com/llms.txt)
 - [GitHub](https://github.com/tonizemani2)
 
 ## API Evangelist rating
 
-**Kin Score 7.3** — minimal · rubric 0.30.0 · scored 2026-12-06
+**Kin Score 8.3** — minimal · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.7 |
+| Discoverability | 70.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 4.8 |
-| Developer ergonomics | 4.8 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 9.5 |
 | Access clarity | 0.0 |
 
-**Agent readiness 4.1** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -128,7 +128,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -138,12 +138,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Energy & Utilities
+**Regulatory alignment 4.9** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zemanium-com/](https://apis.io/providers/zemanium-com/).
 
