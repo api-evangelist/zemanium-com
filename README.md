@@ -64,17 +64,22 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zemanium builds Pandora, a casing joint for superhot geothermal wells operating at 450 to 500 °C. The company scores registered forecasts against regulator data, providing a platform for geothermal energy stakeholders to assess and improve well performance. By integrating advanced sensor data and predictive analytics, Zemanium aims to enhance safety, efficiency, and environmental compliance in high‑temperature geothermal projects.
+Zemanium is a Berlin‑based geothermal invention laboratory founded in 2026 by Toni Zemani. The company develops hardware and open‑source models for super‑hot geothermal wells, including the Durandal casing joint designed to operate at temperatures up to 500 °C. Zemanium publishes a range of open data sets such as monthly temperature and production records for Fervo Energy’s Project Red wells, Nevada geothermal plant output, field temperature histories, and simulated levelized cost of electricity cases generated with a GEOPHIRES‑based model. All data and software are released under CC BY 4.0 licenses, enabling researchers, engineers, and investors to explore enhanced geothermal systems without proprietary barriers.
 
-**Areas:** Company · Geothermal · Energy · Analytics · Forecasting
+**Areas:** Company · Geothermal · Energy · Forecasting · Open Data · MCP
 
 ## zemanium on APIs.io
 
 Everything profiled for zemanium is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zemanium-com/](https://apis.io/providers/zemanium-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (6)
 
-- [Zemanium API](https://apis.io/apis/zemanium-com/zemanium-api/) — Zemanium provides data and analytics for geothermal well performance via its platform.
+- [Zemanium Geothermal Records MCP Server](https://apis.io/apis/zemanium-com/zemanium-geothermal-records-mcp-server/) — Read-only MCP server (Streamable HTTP, no key) over public geothermal records -- Project Red monthly regulator data, Zemanium's registered forecast, Nevada…
+- [Zemanium Project Red Monthly Record (JSON)](https://apis.io/apis/zemanium-com/project-red-monthly/) — Monthly wellhead temperature and produced and injected volumes of Fervo Energy's Project Red well pair in Nevada, compiled from the state regulator record.…
+- [Zemanium Project Red Forecast (JSON)](https://apis.io/apis/zemanium-com/project-red-forecast/) — Zemanium's registered, time-stamped monthly forecast for the Project Red well pair, scored each month against the regulator record. Static JSON, no key, CC…
+- [Zemanium Nevada Plant Output (JSON)](https://apis.io/apis/zemanium-com/nevada-plant-output/) — Nevada geothermal plant output records compiled from the state regulator. Static JSON, no key, CC BY 4.0.
+- [Zemanium Nevada Field Temperature (JSON)](https://apis.io/apis/zemanium-com/nevada-field-temperature/) — Produced-fluid temperature by Nevada geothermal field over time, compiled from the state regulator. Static JSON, no key, CC BY 4.0.
+- [Zemanium Geothermal Cost Cases (JSON)](https://apis.io/apis/zemanium-com/geothermal-lcoe-cases/) — Simulated geothermal power-cost (LCOE) cases from Zemanium's GEOPHIRES-based model, labelled SIMULATED. Static JSON, no key, CC BY 4.0.
 
 ### Published properties
 
@@ -91,20 +96,20 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://zemanium.com)
-- [Documentation](https://zemanium.com/llms.txt)
+- [Support](https://zemanium.com/#contact)
 - [GitHub](https://github.com/tonizemani2)
 
 ## API Evangelist rating
 
-**Kin Score 7.0** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 7.3** — minimal · rubric 0.30.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
+| Discoverability | 76.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 9.5 |
+| Developer ergonomics | 4.8 |
 | Access clarity | 0.0 |
 
 **Agent readiness 4.1** — human-only
